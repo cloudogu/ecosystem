@@ -1,6 +1,6 @@
 <p align="center">
     <a href="https://cloudogu.com/">
-        <img src="https://cloudogu.com/assets/cloudogu-logo-f1f26e5c32f240d0a161cebe71e91138ee5662c1f99fb314539a4763ef5959a946130f1a12e9bc39c83c127092a66b919d1fae86fadd5fe9639d06032787a03d.svg" alt="Cloudogu Logo" title="Cloudogu Logo" align="center"  width="300"/>
+        <img src="https://raw.githubusercontent.com/cloudogu/ces-theme/v0.10.2/dist/images/logo/logo-blue-320px.png" alt="Cloudogu Logo" title="Cloudogu Logo" align="center"  width="160"/>
     </a>
 </p>
 <br>
@@ -10,20 +10,7 @@
 
 
 This is the repository containing all setup scripts and resources to install a Cloudogu EcoSystem.
-For help, you can have a look at our documentation or ask a question in our community.
-<br><br>
-<p align="center">
-   <a href="https://docs.cloudogu.com/?mtm_campaign=ecosystem&mtm_kwd=imprint&mtm_source=github&mtm_medium=link">
-       <img src="https://my.cloudogu.com/images/icons/docsIcon.svg" width="30">
-   </a> 
-    <a href="https://docs.cloudogu.com/?mtm_campaign=ecosystem&mtm_kwd=imprint&mtm_source=github&mtm_medium=link">Documentation</a>
-    &nbsp;&nbsp;
-    <a href="https://community.cloudogu.com/c/cloudogu-ecosystem/18?mtm_campaign=ecosystem&mtm_kwd=imprint&mtm_source=github&mtm_medium=link">
-        <img src="https://my.cloudogu.com/images/icons/talkIcon.svg" width="30">
-    </a>
-    <a href="https://community.cloudogu.com/c/cloudogu-ecosystem/18?mtm_campaign=ecosystem&mtm_kwd=imprint&mtm_source=github&mtm_medium=link" style="color: #00629E;">Community</a>
-</p>
-<br>
+For help, you can have a look at our [documentation](https://docs.cloudogu.com/?mtm_campaign=ecosystem&mtm_kwd=imprint&mtm_source=github&mtm_medium=link).
 
 
 ## Quick start
