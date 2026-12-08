@@ -7,7 +7,7 @@ welche einem Nutzer zugewiesen werden können. Die "cesManager"-Gruppe und die "
 können im User Management unter dem Reiter "Gruppen" weitere Gruppen hinzugefügt und den Benutzern zugewiesen
 werden. Diese Gruppen werden auf die einzelnen Dogus übertragen und können dort berechtigt werden. 
 
-Weitere Informationen zum Rechtemanagement finden Sie [hier](https://docs.cloudogu.com/de/usermanual/usermgt/documentation/#rechtekonzept-im-cloudogu-ecosystem).
+Weitere Informationen zum Rechtemanagement finden Sie [hier](https://classic-docs.cloudogu.com/de/usermanual/usermgt/documentation/#rechtekonzept-im-cloudogu-ecosystem).
 
 #### cesManager Gruppe
 Ein Nutzer in der cesManager Gruppe hat Zugriff auf die Administrativen Dogus, wie zum Beispiel das Backup & Restore Dogu.
